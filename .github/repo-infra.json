@@ -10,5 +10,6 @@
   ],
   "release_assets": [
     "oposs_apc_wireless-*.mkp"
-  ]
+  ],
+  "checkmk_exchange_icon": "Gauge"
 }
