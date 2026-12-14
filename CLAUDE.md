@@ -1,7 +1,7 @@
 # cmk-oposs_apc_wireless
 
 Checkmk SNMP plugin for APC wireless temperature and humidity sensors.
-Migrated from oegig-plugins to Checkmk 2.3.x v2 API.
+Migrated from a legacy plugin to Checkmk 2.3.x v2 API.
 
 ## Components
 
