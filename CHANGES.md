@@ -73,7 +73,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## 0.1.0 - 2026-03-04
 ### New
-- Initial migration from oegig-plugins to Checkmk 2.3.x v2 API
+- Initial migration from the legacy plugin to Checkmk 2.3.x v2 API
 - Single SimpleSNMPSection fetching wireless sensor table (name, temp, humidity)
 - 2 check plugins: Temperature, Humidity (both item-based per sensor)
 - Graphing definitions for temperature and humidity
